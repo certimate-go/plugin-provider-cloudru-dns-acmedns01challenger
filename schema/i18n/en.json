@@ -1,0 +1,8 @@
+{
+  "plugin.cloudru-dns.name": "Cloud.ru (DEPRECATED)",
+  "plugin.cloudru-dns.description": "ACME DNS-01 via Cloud.ru (DEPRECATED).",
+  "plugin.cloudru-dns.access.serviceInstanceId": "Service Instance ID (parentId)",
+  "plugin.cloudru-dns.access.keyId": "Key ID (login)",
+  "plugin.cloudru-dns.access.secret": "Key Secret",
+  "plugin.cloudru-dns.config.httpTimeout": "API request timeout in seconds"
+}

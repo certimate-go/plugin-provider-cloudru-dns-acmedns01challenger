@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "cloudru-dns",
+  "access_provider_type": "cloudru-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "cloudru-dns.exe",
+  "icon": "icon.svg",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.cloudru-dns.name",
+  "description": "ACME DNS-01 via Cloud.ru (DEPRECATED)."
+}

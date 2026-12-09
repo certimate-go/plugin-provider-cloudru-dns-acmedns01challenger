@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "cloudru-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serviceInstanceId",
+        "valueType": "text",
+        "labelKey": "plugin.cloudru-dns.access.serviceInstanceId",
+        "required": true
+      },
+      {
+        "name": "keyId",
+        "valueType": "text",
+        "labelKey": "plugin.cloudru-dns.access.keyId",
+        "required": true
+      },
+      {
+        "name": "secret",
+        "valueType": "secret",
+        "labelKey": "plugin.cloudru-dns.access.secret",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

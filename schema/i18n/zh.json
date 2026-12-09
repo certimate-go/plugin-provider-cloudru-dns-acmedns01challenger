@@ -1,0 +1,8 @@
+{
+  "plugin.cloudru-dns.name": "Cloud.ru（已弃用）",
+  "plugin.cloudru-dns.description": "通过 Cloud.ru（已弃用） 完成 ACME DNS-01 验证。",
+  "plugin.cloudru-dns.access.serviceInstanceId": "服务 实例 ID",
+  "plugin.cloudru-dns.access.keyId": "密钥 ID",
+  "plugin.cloudru-dns.access.secret": "密钥",
+  "plugin.cloudru-dns.config.httpTimeout": "HTTP 超时"
+}
